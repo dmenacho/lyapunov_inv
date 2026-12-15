@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cp \"/Users/daniel/Codes/MS Michigan/AI for Science/lyapunov_inv/full_pipeline.py\" \"/Users/daniel/Codes/MS Michigan/AI for Science/lyapunov_inv/Lyapunov for Stability/full_pipeline.py\")",
+      "Bash(cp \"/Users/daniel/Codes/MS Michigan/AI for Science/lyapunov_inv/src/dynamic_models.py\" \"/Users/daniel/Codes/MS Michigan/AI for Science/lyapunov_inv/Lyapunov for Stability/src/dynamic_models.py\")",
+      "Bash(cp \"/Users/daniel/Codes/MS Michigan/AI for Science/lyapunov_inv/src/lyap_models.py\" \"/Users/daniel/Codes/MS Michigan/AI for Science/lyapunov_inv/Lyapunov for Stability/src/lyap_models.py\")",
+      "Bash(cp \"/Users/daniel/Codes/MS Michigan/AI for Science/lyapunov_inv/src/learners.py\" \"/Users/daniel/Codes/MS Michigan/AI for Science/lyapunov_inv/Lyapunov for Stability/src/learners.py\")",
+      "Bash(cp \"/Users/daniel/Codes/MS Michigan/AI for Science/lyapunov_inv/src/inverser_modeling.py\" \"/Users/daniel/Codes/MS Michigan/AI for Science/lyapunov_inv/Lyapunov for Stability/src/inverser_modeling.py\")",
+      "Bash(brew install *)",
+      "Bash(python3 *)",
+      "Bash(grep -E \"\\(Epoch|Final|Grid|Mean|====|Stab|Lyap|Saved|INSIDE|OUTSIDE|ok|↓|↑|✓|✗|All correct|[0-9]{1,5}  [0-9\\\\.\\\\-e]+\\)\")",
+      "Bash(grep -Ev \"^\\(Training 100|  0%|$\\)\")",
+      "Bash(python toy_roa_pinn_W.py)"
+    ]
+  }
+}
